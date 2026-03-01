@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Project specific
+.agent/
+.system_generated/
+*.log
+DuckHunt-JS-master/node_modules/
+DuckHunt-JS-master/dist/duckhunt.js.map
+DuckHunt-JS-master/.hardsource/
